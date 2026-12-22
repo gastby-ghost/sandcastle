@@ -32,6 +32,8 @@ export default defineConfig({
   dts: true,
   treeshake: true,
   external: ["@vercel/sandbox", "@daytona/sdk", "e2b", "modal", "@fly/sprites"],
+  // Our plugin vendors dist without node_modules; bundle the runtime dependency used by the main entry.
+  noExternal: ["@clack/prompts"],
   define: {
     __SANDCASTLE_VERSION__: JSON.stringify(pkg.version),
   },
