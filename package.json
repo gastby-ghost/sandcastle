@@ -60,7 +60,7 @@
   },
   "scripts": {
     "build": "tsup",
-    "postbuild": "node scripts/copy-templates.mjs && node scripts/check-public-types-effect-free.mjs",
+    "postbuild": "node scripts/copy-templates.mjs && node scripts/copy-minimax-runner.mjs && node scripts/check-public-types-effect-free.mjs",
     "test": "vitest run",
     "test:watch": "vitest",
     "test:local": "vitest run --config vitest.local.config.ts",

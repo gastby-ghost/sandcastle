@@ -68,6 +68,8 @@ export {
   pi,
   vibe,
 } from "./AgentProvider.js";
+export { minimax } from "./minimax.js";
+export type { MinimaxOptions } from "./minimax.js";
 export type {
   AgentProvider,
   AgentCommandOptions,
